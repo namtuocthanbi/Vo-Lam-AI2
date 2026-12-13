@@ -1,0 +1,23 @@
+# Nguồn gốc & Bản quyền asset (CREDITS)
+
+## Của tác giả (an toàn)
+- Mã nguồn, thuật toán AI2, thiết kế game, cân bằng, hệ thống chiêu thức, lời bình luận: © <TÊN BẠN>, 2026.
+- Cảnh vật làng, hiệu ứng, và toàn bộ ẢNH NỀN / MẶT ĐẤT / BẢN ĐỒ: ảnh gốc tạo bằng mã, thuộc dự án này.
+- Tên phe/phái/chiêu (bản Trịnh–Nguyễn): đặt mới.
+
+## Bên thứ ba (đã kiểm tra)
+| Asset | Nguồn | Giấy phép | Trạng thái |
+|---|---|---|---|
+| Animation nhân vật | Mua trên itch.io | **CC0** | ✅ An toàn, dùng thương mại được |
+| Mô hình bò/dân/trang phục/vũ khí | AI 3D trả phí (Meshy/Tripo) | Gói trả phí, cho dùng thương mại | ✅ An toàn |
+| staff.glb (gậy) | Mua có giấy phép | Cho dùng thương mại | ✅ An toàn |
+| three.js | threejs.org | MIT | ✅ Ghi credit |
+
+## Âm thanh (bản công khai hiện tại)
+- Nhạc nền + 6 tiếng động: ĐÃ GỠ (thay bằng file câm) vì bản gốc lấy từ VLTK.
+- Sẽ bổ sung sau: nhạc do tác giả tạo + tiếng động CC0 (freesound.org, pixabay.com).
+- Giọng bình luận: do trình duyệt đọc (Web Speech), không phải file, không dính bản quyền.
+
+## Đã loại bỏ khỏi dự án (từ VLTK — KHÔNG dùng)
+- Toàn bộ ảnh nền, mặt đất, bản đồ cũ.
+- Nhạc nền music.mp3 và 6 file tiếng động cũ.
