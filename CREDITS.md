@@ -13,9 +13,13 @@
 | staff.glb (gậy) | Mua có giấy phép | Cho dùng thương mại | ✅ An toàn |
 | three.js | threejs.org | MIT | ✅ Ghi credit |
 
-## Âm thanh (bản công khai hiện tại)
-- Nhạc nền + 6 tiếng động: ĐÃ GỠ (thay bằng file câm) vì bản gốc lấy từ VLTK.
-- Sẽ bổ sung sau: nhạc do tác giả tạo + tiếng động CC0 (freesound.org, pixabay.com).
+## Âm thanh
+- Nhạc nền: 2 bản do tác giả sáng tác bằng AI, ghép lại (kiểm tra điều khoản công cụ AI cho dùng thương mại).
+- Tiếng kiếm va chạm: Freesound #580168 của "shoshi7".
+- Tiếng bước chân: Kenney "Impact Sounds" — CC0 (kenney.nl). Ghi credit Kenney (không bắt buộc nhưng nên có).
+- Tiếng đấm: Freesound #753685 của "kvv_audio".
+- Tiếng hét (nữ/nam): Freesound #405328 của "drotzruhn" (giọng nam = hạ cao độ từ cùng nguồn).
+  → Kiểm tra lại giấy phép các file Freesound (#580168, #753685, #405328): nếu CC0 thì tự do; nếu CC-BY thì phải ghi tên tác giả (đã ghi ở trên).
 - Giọng bình luận: do trình duyệt đọc (Web Speech), không phải file, không dính bản quyền.
 
 ## Đã loại bỏ khỏi dự án (từ VLTK — KHÔNG dùng)
