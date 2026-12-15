@@ -1690,7 +1690,7 @@ const director25a2=(()=>{
  body.hud2622 #menu06 [data-client-menu26],body.hud2622 #menu06 [data-client-settings26]{position:fixed;top:calc(max(4px,env(safe-area-inset-top)) + 38px);bottom:auto;left:8px;right:8px;width:auto;max-width:540px;max-height:55vh;overflow:auto;overscroll-behavior:contain;background:#19251efc;margin:0 auto;z-index:30;padding:10px}
  body.hud2622 #status,body.hud2622 #hp,body.hud2622 #stage .unused2622{display:none!important}
  @media(min-width:800px){body.hud2622 #upper2622{grid-template-columns:160px minmax(0,420px) 190px;justify-content:space-between}body.hud2622 #stage.cameraRight2622 #upper2622{grid-template-columns:190px minmax(0,420px) 160px}}
- @media(max-height:480px) and (orientation:landscape){body.hud2622 #menu06{left:auto;right:5px;width:53vw!important}body.hud2622 #upper2622{right:5px;grid-template-columns:110px minmax(0,220px) 110px;justify-content:space-between}body.hud2622 #stage.cameraRight2622 #upper2622{grid-template-columns:110px minmax(0,220px) 110px}body.hud2622 #c25caption{display:block!important;-webkit-line-clamp:unset;max-height:150px;overflow-y:auto;-webkit-overflow-scrolling:touch}body.hud2622 #cam22 details button{min-height:24px}body.hud2622 #menu06 .primary2622 button{min-height:38px}}
+ @media(max-height:480px) and (orientation:landscape){body.hud2622 #menu06{left:auto;right:5px;width:53vw!important}body.hud2622 #upper2622{right:5px;grid-template-columns:110px minmax(0,220px) 110px;justify-content:space-between}body.hud2622 #stage.cameraRight2622 #upper2622{grid-template-columns:110px minmax(0,220px) 110px}body.hud2622 #c25caption{-webkit-line-clamp:3}body.hud2622 #cam22 details button{min-height:24px}body.hud2622 #menu06 .primary2622 button{min-height:38px}}
 
  /* 2.6A2.3: align the two upper overlays with Menu; move combat status to command heading. */
  body.hud2622 #upper2622{top:max(4px,env(safe-area-inset-top));grid-template-columns:minmax(0,29fr) minmax(0,45fr) minmax(0,26fr)}
@@ -1846,8 +1846,8 @@ function mixerStepA15(f,dt){if(f.root.visible===false)return false;sphA15.center
 // A16: ẩn toàn bộ menu, bố cục ngang, thanh lệnh tự mờ, chạm chọn mục tiêu / đồng đội.
 (function uiA16(){try{
  const css=document.createElement('style');css.textContent=`.offA16{display:none!important}
-#quickA16{display:flex;gap:3px;min-width:0;flex-wrap:wrap}
-#quickA16 button{flex:0 0 auto;min-height:28px;margin:0;padding:2px 8px;font-size:clamp(10px,2.6vw,13px);white-space:nowrap;border-radius:8px;border:1px solid #b49b61;background:#13251de8;color:#f4d28e;touch-action:manipulation}
+#quickA16{display:flex;gap:3px;min-width:0}
+#quickA16 button{flex:1;min-width:0;min-height:28px;margin:0;padding:2px 4px;font-size:clamp(10px,2.6vw,13px);white-space:nowrap;border-radius:8px;border:1px solid #b49b61;background:#13251de8;color:#f4d28e;touch-action:manipulation}
 #unhideA16{display:none;position:absolute;top:max(8px,env(safe-area-inset-top));left:max(8px,env(safe-area-inset-left));z-index:80;width:46px;height:46px;box-shadow:0 0 0 2px #0008;border-radius:10px;border:1px solid #e6cb8088;background:#14120ecc;color:#f2d398;font-size:20px;padding:0;touch-action:manipulation}
 #toastA16{position:absolute;left:50%;top:18%;transform:translateX(-50%);z-index:79;padding:6px 12px;border-radius:14px;background:#14120ed9;color:#fbe7b5;font:600 13px system-ui;pointer-events:none;opacity:0;transition:opacity .25s}
 #toastA16.on{opacity:1}
@@ -1855,9 +1855,9 @@ function mixerStepA15(f,dt){if(f.root.visible===false)return false;sphA15.center
 body.cleanA16 #menu06,body.cleanA16 #upper2622,body.cleanA16 #status{display:none!important}
 body.cleanA16 #unhideA16{display:block}
 body.subOffA16 #comment25a,body.subAutoA16.voiceOkA16 #comment25a{display:none!important}
-#menu06{transition:opacity .7s ease}
-@media (orientation:landscape) and (max-height:540px){body.idleA16 #menu06:not(:has([data-client-menu26]:not([hidden]),[data-client-settings26]:not([hidden]))){opacity:.82}}
-body.rotA16.idleA16 #menu06:not(:has([data-client-menu26]:not([hidden]),[data-client-settings26]:not([hidden]))){opacity:.82}
+#menu06{transition:opacity .4s}
+@media (orientation:landscape) and (max-height:540px){body.idleA16 #menu06:not(:has([data-client-menu26]:not([hidden]),[data-client-settings26]:not([hidden]))){opacity:.45}}
+body.rotA16.idleA16 #menu06:not(:has([data-client-menu26]:not([hidden]),[data-client-settings26]:not([hidden]))){opacity:.45}
 html.rotA16,html.rotA16 body{overflow:hidden!important;height:100%}
 body.rotA16{position:fixed!important;top:max(env(safe-area-inset-top,0px),40px);left:var(--rwA16);width:calc(var(--rhA16) - max(env(safe-area-inset-top,0px),40px) - env(safe-area-inset-bottom,0px))!important;height:var(--rwA16)!important;transform-origin:0 0;transform:rotate(90deg);margin:0!important}
 body.rotA16 #stage{position:fixed!important;inset:0!important;width:100%!important;height:100%!important;margin:0!important}
@@ -1884,11 +1884,12 @@ body.rotA16.hud2622 #dock2622{line-height:1.15!important}
 body.rotA16.hud2622 #menu06 [data-client-menu26],body.rotA16.hud2622 #menu06 [data-client-settings26]{position:fixed!important;top:3px!important;bottom:auto!important;left:50%!important;right:auto!important;transform:translateX(-50%)!important;width:min(86%,620px)!important;max-width:none!important;max-height:calc(var(--rwA16) - 60px)!important;overflow-y:auto!important;-webkit-overflow-scrolling:touch;background:#121410f6!important;font-size:11px;column-width:200px;column-gap:10px}
 body.rotA16.hud2622 #menu06 [data-client-menu26] *,body.rotA16.hud2622 #menu06 [data-client-settings26] *{break-inside:avoid}
 body.rotA16.hud2622 #menu06 .grpA16{margin:3px 0!important;padding:4px 6px!important;break-inside:avoid}
-body.rotA16 #quickA16 button,body.rotA16 #topClient26 button{font-size:12px}
+body.rotA16 #topClient26 button{font-size:12px}
+body.rotA16 #quickA16 button{font-size:10px;padding:2px 3px;min-height:26px}
 @media (orientation:landscape){#rotA16{display:none}}
 `;document.head.append(css);
  const stageEl=$('stage');const quick=document.createElement('div');quick.id='quickA16';
- const rb=document.createElement('button');rb.id='rotA16';const btn=document.createElement('button');btn.id='cleanA16';btn.textContent='Ẩn menu';quick.append(rb,btn);
+ const rb=document.createElement('button');rb.id='rotA16';const btn=document.createElement('button');btn.id='cleanA16';btn.textContent='⛶ Ẩn menu';quick.append(rb,btn);
  const top=$('topClient26');if(top&&top.parentElement)top.after(quick);else stageEl.append(quick);
  const unhide=document.createElement('button');unhide.id='unhideA16';unhide.textContent='☰';unhide.title='Hiện menu';stageEl.append(unhide);
  const setVars=()=>{document.documentElement.style.setProperty('--rwA16',innerWidth+'px');document.documentElement.style.setProperty('--rhA16',innerHeight+'px');};
@@ -1907,7 +1908,7 @@ body.rotA16 #quickA16 button,body.rotA16 #topClient26 button{font-size:12px}
  const soundGrp=[...document.querySelectorAll('#menu06 .grpA16')].find(g=>g.firstElementChild?.textContent==='Âm thanh');
  if(soundGrp){const lab=document.createElement('label');lab.className='line06 qualityA16';lab.append('Phụ đề bình luận');const sel=document.createElement('select');for(const [v,t] of [['auto','Tự động (ẩn khi có giọng)'],['on','Luôn hiện'],['off','Tắt']]){const o=document.createElement('option');o.value=v;o.textContent=t;sel.append(o);}sel.value=subMode;sel.onchange=()=>applySub(sel.value);lab.append(sel);soundGrp.append(lab);}
  // tự mờ thanh lệnh khi màn hình ngang và không chạm 3,5 giây
- let idleT=0;const wake=()=>{document.body.classList.remove('idleA16');clearTimeout(idleT);idleT=setTimeout(()=>document.body.classList.add('idleA16'),7000);};$('menu06')?.addEventListener('pointerdown',wake,true);wake();
+ let idleT=0;const wake=()=>{document.body.classList.remove('idleA16');clearTimeout(idleT);idleT=setTimeout(()=>document.body.classList.add('idleA16'),3500);};$('menu06')?.addEventListener('pointerdown',wake,true);wake();
  // chạm vào nhân vật: kẻ địch = chọn mục tiêu, đồng đội = bám theo & hỗ trợ
  const el=renderer.domElement,v=new THREE.Vector3();let down=null;
  el.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY,t:performance.now()};},true);
