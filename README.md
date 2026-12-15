@@ -19,12 +19,10 @@ Mở bằng Safari (iPhone) hoặc Chrome. Chạm vào màn hình một lần đ
 ## ❤ Ủng hộ tác giả
 Game được làm bởi một người, miễn phí. Nếu bạn thấy vui, mời tác giả một ly cà phê:
 - GitHub Sponsors: <https://github.com/sponsors/TÊN-BẠN>
-- Ko-fi: <https://ko-fi.com/TÊN-BẠN>
-- Buy Me a Coffee: <https://buymeacoffee.com/TÊN-BẠN>
-- PayPal: <https://paypal.me/TÊN-BẠN>
+- PayPal: https://www.paypal.me/TuyenPham319
 
 (Xoá dòng nào bạn không dùng. Mỗi dịch vụ cần bạn tự đăng ký tài khoản trước.)
 
 ## Bản quyền
-© 2026 <TÊN BẠN>. Xem BAN-QUYEN.md và CREDITS.md.
+© 2026 Tuyen Pham. Xem BAN-QUYEN.md và CREDITS.md.
 Dùng thư viện three.js (giấy phép MIT).
