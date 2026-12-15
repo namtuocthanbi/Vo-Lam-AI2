@@ -18,7 +18,7 @@ Mở bằng Safari (iPhone) hoặc Chrome. Chạm vào màn hình một lần đ
 
 ## ❤ Ủng hộ tác giả
 Game được làm bởi một người, miễn phí. Nếu bạn thấy vui, mời tác giả một ly cà phê:
-- GitHub Sponsors: <https://github.com/sponsors/TÊN-BẠN>
+- Venmo: https://venmo.com/u/Tuyen-Pham-10
 - PayPal: https://www.paypal.me/TuyenPham319
 
 (Xoá dòng nào bạn không dùng. Mỗi dịch vụ cần bạn tự đăng ký tài khoản trước.)
