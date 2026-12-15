@@ -5,7 +5,7 @@ Mỗi nhân vật do một AI tự ra quyết định (AI2): chọn mục tiêu,
 Người chơi ra lệnh chiến thuật và quan sát trận đánh trong bối cảnh làng quê Việt thời Trịnh – Nguyễn.
 
 ## ▶ Chơi ngay
-👉 **<DÁN LINK GITHUB PAGES CỦA BẠN VÀO ĐÂY>**
+👉 https://github.com/namtuocthanbi/Vo-Lam-AI2.git
 
 Mở bằng Safari (iPhone) hoặc Chrome. Chạm vào màn hình một lần để bật bình luận bằng giọng.
 
