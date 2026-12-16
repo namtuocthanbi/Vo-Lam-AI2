@@ -1,5 +1,8 @@
 {
-  "costHP16": 0.5,
-  "costSP16": 0.5,
-  "costMP16": 0.3
+  "costHP16": 1,
+  "costSP16": 1,
+  "costMP16": 1,
+  "lvMin": 10,
+  "lvMax": 150,
+  "lvCap": 150
 }
