@@ -1,6 +1,6 @@
 # Bản quyền & Điều khoản sử dụng
 
-© 2026 <TÊN BẠN>. Bảo lưu mọi quyền (All rights reserved).
+© 2026 <Tuyen Pham>. Bảo lưu mọi quyền (All rights reserved).
 
 Trò chơi này, bao gồm mã nguồn, thuật toán AI điều khiển nhân vật (AI2),
 thiết kế màn chơi, hệ thống chiêu thức, cân bằng và lời bình luận, là sản phẩm
