@@ -1,5 +1,5 @@
 {
-  "costHP16": 1,
-  "costSP16": 1,
-  "costMP16": 1
+  "costHP16": 0.5,
+  "costSP16": 0.5,
+  "costMP16": 0.3
 }
