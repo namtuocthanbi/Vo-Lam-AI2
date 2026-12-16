@@ -1,8 +1,9 @@
 {
-  "costHP16": 1,
-  "costSP16": 1,
-  "costMP16": 1,
-  "lvMin": 10,
+  "costHP16": 0.5,
+  "costSP16": 0.5,
+  "costMP16": 0.4,
+  "lvCap": 150,
+  "lvMin": 150,
   "lvMax": 150,
-  "lvCap": 150
+  "respawn": 8
 }
