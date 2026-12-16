@@ -21,8 +21,6 @@ Game được làm bởi một người, miễn phí. Nếu bạn thấy vui, m�
 - Venmo: https://venmo.com/u/Tuyen-Pham-10
 - PayPal: https://www.paypal.me/TuyenPham319
 
-(Xoá dòng nào bạn không dùng. Mỗi dịch vụ cần bạn tự đăng ký tài khoản trước.)
-
 ## Bản quyền
 © 2026 Tuyen Pham. Xem BAN-QUYEN.md và CREDITS.md.
 Dùng thư viện three.js (giấy phép MIT).
