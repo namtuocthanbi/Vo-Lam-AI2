@@ -18,4 +18,4 @@ KHÔNG ĐƯỢC PHÉP nếu chưa có sự đồng ý bằng văn bản của t�
 Một số tài nguyên (mô hình, âm thanh, hình ảnh, thư viện) thuộc về bên thứ ba
 và theo giấy phép riêng của chúng — xem file CREDITS.md.
 
-Liên hệ xin phép: <EMAIL CỦA BẠN>
+Liên hệ xin phép: Tuyen.master@gmail.com
