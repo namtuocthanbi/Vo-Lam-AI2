@@ -3,8 +3,8 @@
   "costSP16": 0.5,
   "costMP16": 0.2,
   "lvCap": 150,
-  "lvMin": 150,
+  "lvMin": 10,
   "lvMax": 150,
-  "respawn": 5,
+  "respawn": 16,
   "react": 0.5
 }
