@@ -5,7 +5,7 @@
   "lvMin": 10,
   "lvMax": 150,
   "lvCap": 150,
-  "respawn": 0,
+  "respawn": 8,
   "react": 0.5,
   "pushEnable": false,
   "pushbackX": 12,
