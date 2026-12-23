@@ -1186,7 +1186,7 @@ function generalDutyA7(f,g,p){
  if(f===player06()&&f.order!=='Tự do'&&f.order!=='Thủ')return false;
  const d=f.root.position.distanceTo(g.root.position);
  const direct=p.threats.some(e=>e.health>0&&(e.target===g||e.busy?.target===g));
- return !!(p.lastStand||p.critical||p.hp<.35||f.rescue23q?.g===g||d<=2.6&&(direct||p.threats.length>=2));
+ return !!(p.lastStand||p.critical||p.hp<.35||f.rescue23q?.g===g||d<=2.6&&direct);
 }
 function defendGeneralA7(f,g,p,dt){
  const pos=f.root.position,gp=g.root.position,gd=pos.distanceTo(gp);
@@ -1199,12 +1199,12 @@ function defendGeneralA7(f,g,p,dt){
  const o=visibleThreats.sort((a,b)=>score(a)-score(b))[0];
  const ready=idleSkills23n(f).filter(s=>(f.cd.get(s[0])||0)<=0&&stats(s).damage>0);
  if(o){f.target=o;const d=pos.distanceTo(o.root.position);const use=ready.filter(s=>d<=stats(s).range);
- if(use.length&&gd<=3.5){use.sort((a,b)=>{const k=stats(a),l=stats(b);return (l.damage/(1+l.wind)+(f.health/f.maxHP<.20?l.range*12:0))-(k.damage/(1+k.wind)+(f.health/f.maxHP<.20?k.range*12:0));});f.actionText='Tử thủ · bảo vệ tướng';attack(f,o,use[0]);if(f.busy)return true;}
+ if(use.length&&gd<=3.9){use.sort((a,b)=>{const k=stats(a),l=stats(b);return (l.damage/(1+l.wind)+(f.health/f.maxHP<.20?l.range*12:0))-(k.damage/(1+k.wind)+(f.health/f.maxHP<.20?k.range*12:0));});f.actionText='Tử thủ · bảo vệ tướng';attack(f,o,use[0]);if(f.busy)return true;}
  }
- if(gd>2.35){const goal=rallyGoal23f(f,g);f.actionText='Tử thủ · về cứu tướng';move(f,goal.x,goal.z,dt,f.st>=12?.76:.22);return true;}
+ if(gd>3.0){const goal=rallyGoal23f(f,g);f.actionText='Tử thủ · về cứu tướng';move(f,goal.x,goal.z,dt,f.st>=12?.76:.22);return true;}
  if(o){const b=o.root.position,d=pos.distanceTo(b);const range=ready.length?Math.max(...ready.map(s=>stats(s).range)):.28;
  if(d>range*.85&&d>.10&&f.st>=8){const gap=Math.min(d*.8,Math.max(.16,range*.72));const x=b.x+(pos.x-b.x)/d*gap,z=b.z+(pos.z-b.z)/d*gap;
- if(free(x,z)&&Math.hypot(x-gp.x,z-gp.z)<=2.6){f.actionText='Tử thủ · chặn địch';move(f,x,z,dt,.65);return true;}}
+ if(free(x,z)&&Math.hypot(x-gp.x,z-gp.z)<=3.2){f.actionText='Tử thủ · chặn địch';move(f,x,z,dt,.65);return true;}}
  turnTo(f,angleTo(f,b.x,b.z),dt);}
  f.actionText='Tử thủ · giữ tuyến phòng thủ';play(f,G,true);return true;
 }
